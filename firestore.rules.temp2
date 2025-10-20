@@ -1,0 +1,141 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    function isAdmin() {
+      return isAuthenticated() && 
+             exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == 'admin';
+    }
+    
+    function isModerator() {
+      return isAuthenticated() && 
+             exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+             get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role in ['admin', 'moderator'];
+    }
+    
+    function isValidUser() {
+      return isAuthenticated() && 
+             exists(/databases/$(database)/documents/users/$(request.auth.uid));
+    }
+
+    // Users collection - users can read/write their own profile
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create: if isOwner(userId) && 
+                       request.resource.data.uid == userId &&
+                       request.resource.data.role == 'user';
+      allow update: if isOwner(userId) && 
+                       request.resource.data.uid == userId &&
+                       (resource.data.role == request.resource.data.role || isAdmin());
+      allow delete: if isOwner(userId) || isAdmin();
+      
+      match /bookmarks/{bookmarkId} {
+        allow read, write: if isAuthenticated() && request.auth.uid == userId;
+      }
+      
+      match /likes/{likeId} {
+        allow read, write: if isAuthenticated() && request.auth.uid == userId;
+      }
+    }
+
+    match /tools/{toolId} {
+      allow read: if resource.data.status == 'active';
+      allow create: if isValidUser() && 
+                       request.resource.data.submittedBy == request.auth.uid &&
+                       request.resource.data.status == 'active';
+      allow update: if isAdmin() || 
+                       (isOwner(resource.data.submittedBy) && resource.data.status == 'active') ||
+                       (isAuthenticated() && resource.data.status == 'active');
+      allow delete: if isAdmin();
+    }
+
+    // TEMPORARY: Allow unauthenticated writes for migration
+    match /quotes/{quoteId} {
+      allow read: if true;
+      allow create: if true; // TEMPORARY FOR MIGRATION
+      allow update: if isAdmin() || 
+                       (isOwner(resource.data.submittedBy) && resource.data.status == 'active') ||
+                       (isAuthenticated() && resource.data.status == 'active');
+      allow delete: if isAdmin();
+    }
+
+    // TEMPORARY: Allow unauthenticated writes for migration
+    match /funFacts/{factId} {
+      allow read: if true;
+      allow create: if true; // TEMPORARY FOR MIGRATION
+      allow update: if isAdmin() || 
+                       (isOwner(resource.data.submittedBy) && resource.data.status == 'active') ||
+                       (isAuthenticated() && resource.data.status == 'active');
+      allow delete: if isAdmin();
+    }
+
+    match /books/{bookId} {
+      allow read: if resource.data.status == 'active';
+      allow create: if isValidUser() && 
+                       request.resource.data.submittedBy == request.auth.uid &&
+                       request.resource.data.status == 'active';
+      allow update: if isAdmin() || 
+                       (isOwner(resource.data.submittedBy) && resource.data.status == 'active') ||
+                       (isAuthenticated() && resource.data.status == 'active');
+      allow delete: if isAdmin();
+    }
+
+    match /scholarships/{scholarshipId} {
+      allow read: if resource.data.status == 'active';
+      allow write: if isAdmin();
+    }
+
+    match /underReview/{submissionId} {
+      allow read: if isModerator() || isOwner(resource.data.submittedBy);
+      allow create: if isValidUser() && 
+                       request.resource.data.submittedBy == request.auth.uid &&
+                       request.resource.data.status == 'pending';
+      allow update: if isModerator();
+      allow delete: if isAdmin();
+    }
+
+    match /comments/{commentId} {
+      allow read: if resource.data.status == 'active';
+      allow create: if isValidUser() && 
+                       request.resource.data.authorId == request.auth.uid &&
+                       request.resource.data.status == 'active';
+      allow update: if isOwner(resource.data.authorId) || isModerator();
+      allow delete: if isOwner(resource.data.authorId) || isModerator();
+      
+      match /replies/{replyId} {
+        allow read: if resource.data.status == 'active';
+        allow create: if isValidUser() && 
+                         request.resource.data.authorId == request.auth.uid &&
+                         request.resource.data.status == 'active';
+        allow update: if isOwner(resource.data.authorId) || isModerator();
+        allow delete: if isOwner(resource.data.authorId) || isModerator();
+      }
+    }
+
+    match /analytics/{document} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /analytics/stats/daily/{date} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
+

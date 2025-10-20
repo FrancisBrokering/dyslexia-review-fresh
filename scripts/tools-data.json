@@ -1,0 +1,316 @@
+[
+  {
+    "title": "Speechify",
+    "description": "Listen to PDFs, books, docs, websites – anything you read. Over 500,000+ 5-star reviews. Turn any text into natural-sounding speech.",
+    "icon": "https://website.cdn.speechify.com/speechify-og-image.jpg",
+    "websiteUrl": "https://speechify.com",
+    "category": "textToSpeech",
+    "tags": ["text-to-speech", "reading", "accessibility", "audio"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available, Premium $139/year"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Bookshare",
+    "description": "Bookshare is an online library of accessible ebooks for people with reading barriers. Get unlimited access to tens of thousands of books in audio and customizable text formats.",
+    "icon": "https://www.bookshare.org/favicon.ico",
+    "websiteUrl": "https://www.bookshare.org",
+    "category": "textToSpeech",
+    "tags": ["audiobooks", "reading", "accessibility", "education"],
+    "platforms": ["Web", "iOS", "Android"],
+    "pricing": {
+      "type": "free",
+      "price": "Free for qualified individuals"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Read&Write",
+    "description": "Read&Write literacy support provides personalized help to make documents, web pages and common file types more accessible. It helps with everyday tasks like reading text out loud, understanding unfamiliar words, and more.",
+    "icon": "https://www.texthelp.com/favicon.ico",
+    "websiteUrl": "https://www.texthelp.com/en-us/products/read-write/",
+    "category": "textToSpeech",
+    "tags": ["text-to-speech", "reading", "writing", "accessibility", "education"],
+    "platforms": ["Web", "Windows", "Mac", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available, Premium pricing available"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "NaturalReader",
+    "description": "NaturalReader converts any text, PDF, image, webpage and physical book into natural-sounding audio featuring the newest and highest AI voice technology.",
+    "icon": "/tools/natural-reader.png",
+    "websiteUrl": "https://www.naturalreaders.com/webapp.html",
+    "source": "https://www.naturalreaders.com/webapp.html",
+    "category": "textToSpeech",
+    "tags": ["text-to-speech", "reading", "accessibility", "audio", "AI voices", "OCR"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available, Plus $20.90/month or $119/year"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Voice Dream",
+    "description": "Join millions of users and listen to PDFs, textbooks, emails, docs, articles, and more! Supports both iOS and Mac",
+    "icon": "/tools/voice-dream.png",
+    "websiteUrl": "https://www.voicedream.com/",
+    "source": "https://www.voicedream.com/",
+    "category": "textToSpeech",
+    "tags": ["text-to-speech", "reading", "accessibility", "education", "offline", "dyslexia"],
+    "platforms": ["iOS", "Mac"],
+    "pricing": {
+      "type": "paid",
+      "price": "Premium app with one-time purchase"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "VoiceOS",
+    "description": "Speak Your Thoughts Edit with Voice and AI. No reading or typing required. A dictation tool that works with any app.",
+    "icon": "/tools/voice-os.png",
+    "websiteUrl": "https://voiceos.com/",
+    "source": "https://voiceos.com/",
+    "category": "textToSpeech",
+    "tags": ["text-to-speech", "voice", "AI", "dictation", "accessibility", "multimodal"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "VoiceOS",
+    "description": "Speak Your Thoughts Edit with Voice and AI. No reading or typing required. A dictation tool that works with any app.",
+    "icon": "/tools/voice-os.png",
+    "websiteUrl": "https://voiceos.com/",
+    "source": "https://voiceos.com/",
+    "category": "speechToText",
+    "tags": ["speech-to-text", "voice", "AI", "dictation", "accessibility", "multimodal"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "VoiceOS",
+    "description": "Speak Your Thoughts Edit with Voice and AI. No reading or typing required. A dictation tool that works with any app.",
+    "icon": "/tools/voice-os.png",
+    "websiteUrl": "https://voiceos.com/",
+    "source": "https://voiceos.com/",
+    "category": "typingAssistant",
+    "tags": ["writing", "voice", "AI", "dictation", "accessibility", "multimodal"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free tier available"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Otter.ai",
+    "description": "Get live transcripts, automated summaries, action items, advanced AI templates, and use AI Chat to get answers from your meetings. That's how you meet smarter, not harder.",
+    "icon": "/tools/otter.png",
+    "websiteUrl": "https://otter.ai/",
+    "source": "https://otter.ai/",
+    "category": "speechToText",
+    "tags": ["speech-to-text", "transcription", "meetings", "AI", "collaboration", "summaries"],
+    "platforms": ["Web", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free plan available, Business from $19.99/month per user"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Dragon NaturallySpeaking",
+    "description": "Dragon's powerful dictation solutions empower you to create mission‑critical documentation with speed, detail, and accuracy.",
+    "icon": "/tools/dargon.png",
+    "websiteUrl": "https://www.nuance.com/",
+    "source": "https://www.nuance.com/",
+    "category": "speechToText",
+    "tags": ["speech-to-text", "dictation", "professional", "accuracy", "productivity"],
+    "platforms": ["Windows", "Mac"],
+    "pricing": {
+      "type": "paid",
+      "price": "One-time purchase or subscription"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Speechnotes",
+    "description": "Take notes with your voice for free, or automatically transcribe audio & video recordings. Amazingly accurate, secure & blazing fast.",
+    "icon": "/tools/speech-notes.png",
+    "websiteUrl": "https://speechnotes.co/",
+    "source": "https://speechnotes.co/",
+    "category": "speechToText",
+    "tags": ["speech-to-text", "notes", "transcription", "voice", "accessibility", "free"],
+    "platforms": ["Web", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free with premium features available"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Grammarly",
+    "description": "Work with an AI partner that helps turn your thoughts into writing that's clear, credible, and impossible to ignore.",
+    "icon": "/tools/grammarly.png",
+    "websiteUrl": "https://www.grammarly.com/",
+    "source": "https://www.grammarly.com/",
+    "category": "typingAssistant",
+    "tags": ["grammar", "writing", "editing", "AI", "spell-check", "clarity"],
+    "platforms": ["Web", "Windows", "Mac", "iOS", "Android", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free plan available, Premium from $12/month"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "ProWritingAid",
+    "description": "ProWritingAid is the essential toolkit for storytellers, helping over 4 million writers craft their stories and bring them to life.",
+    "icon": "/tools/pro-writing-aid.png",
+    "websiteUrl": "https://prowritingaid.com/",
+    "source": "https://prowritingaid.com/",
+    "category": "typingAssistant",
+    "tags": ["writing", "editing", "grammar", "style", "storytelling", "proofreading"],
+    "platforms": ["Web", "Windows", "Mac", "Chrome Extension"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free plan available, Premium from $10/month"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "Hemingway Editor",
+    "description": "Hemingway makes your writing bold and clear. Put in text and see where you can simplify your prose.",
+    "icon": "/tools/hemingway-editor .png",
+    "websiteUrl": "https://hemingwayapp.com/",
+    "source": "https://hemingwayapp.com/",
+    "category": "typingAssistant",
+    "tags": ["writing", "editing", "readability", "clarity", "simplicity"],
+    "platforms": ["Web", "Windows", "Mac"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free web version, Desktop app $19.99 one-time"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  },
+  {
+    "title": "PaperRater",
+    "description": "Proofread your writing with PaperRater's free online grammar and plagiarism checkers.",
+    "icon": "/tools/paper-rater.png",
+    "websiteUrl": "https://www.paperrater.com/",
+    "source": "https://www.paperrater.com/",
+    "category": "typingAssistant",
+    "tags": ["grammar", "proofreading", "plagiarism", "editing", "education"],
+    "platforms": ["Web"],
+    "pricing": {
+      "type": "freemium",
+      "price": "Free plan available, Premium from $11.21/month"
+    },
+    "featured": true,
+    "likes": 0,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 0,
+    "submittedBy": "system",
+    "status": "active"
+  }
+]
+
+

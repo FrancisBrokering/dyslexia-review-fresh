@@ -1,0 +1,78 @@
+[
+  {
+    "title": "DyslexiaCon, IDA Annual READING, LITERACY & LEARNING CONFERENCE",
+    "logo": "/events/dyslexiaCon.png",
+    "date": "October 23-25, 2025",
+    "location": "Atlanta, GA & Virtual on-demand",
+    "description": "Get ready to be part of the premier event in dyslexia education and advocacy at DyslexiaCon 25! Join us for three days of insightful sessions, dynamic speakers, and innovative discussions designed to equip attendees with practical strategies and the latest research.",
+    "websiteUrl": "https://dyslexiacon.org/",
+    "status": "active",
+    "featured": true,
+    "likes": 156,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 450,
+    "submittedBy": "system"
+  },
+  {
+    "title": "Region 4 Dyslexia Conference",
+    "logo": "/events/region.png",
+    "date": "December 4, 2025",
+    "location": "Houston, Texas",
+    "description": "Join educators, specialists, and advocates for a comprehensive conference focused on dyslexia education and support strategies.",
+    "websiteUrl": "https://esc4.net/event/dyslexia-conference-2025/",
+    "status": "active",
+    "featured": true,
+    "likes": 98,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 320,
+    "submittedBy": "system"
+  },
+  {
+    "title": "DTI's Annual Dyslexia Virtual Conference",
+    "logo": "/events/dti.png",
+    "date": "February 23 – March 20, 2026",
+    "location": "Online",
+    "description": "A comprehensive virtual conference bringing together experts, educators, and families to explore the latest in dyslexia research, intervention strategies, and support systems.",
+    "websiteUrl": "https://www.dyslexiatraininginstitute.org/conference/",
+    "status": "active",
+    "featured": true,
+    "likes": 142,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 380,
+    "submittedBy": "system"
+  },
+  {
+    "title": "IDALA'S Annual Conference, Language & Learning",
+    "logo": "/events/idala.png",
+    "date": "March 7, 2026",
+    "location": "Los Angeles, California",
+    "description": "The International Dyslexia Association of Los Angeles presents its annual conference focusing on language development and learning strategies for individuals with dyslexia.",
+    "websiteUrl": "https://www.dyslexiala.org/annual-conference",
+    "status": "active",
+    "featured": true,
+    "likes": 87,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 290,
+    "submittedBy": "system"
+  },
+  {
+    "title": "Plain Talk About Dyslexia Summit",
+    "logo": "/events/plainTalk.png",
+    "date": "March 11-13, 2026",
+    "location": "New Orleans, LA",
+    "description": "Plain Talk About Literacy and Learning is heralded as the nation's premier literacy institute, providing evidence-based reading research and strategies for those who teach all ages and grade levels.",
+    "websiteUrl": "https://www.mycll.org/plain-talk",
+    "status": "active",
+    "featured": true,
+    "likes": 124,
+    "comments": 0,
+    "bookmarks": 0,
+    "views": 340,
+    "submittedBy": "system"
+  }
+]
+
